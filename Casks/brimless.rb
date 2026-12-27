@@ -1,6 +1,6 @@
 cask "brimless" do
-  version "1.9.7.4"
-  sha256 "e06aeec7eb07021fd3671bea098349fa28db68a25a34353e04ccc9b019dd8f77"
+  version "1.9.7.5"
+  sha256 "6f73b2ce46ea1789c4734f10ace55f5638d66b210b75fef2cdd43036404738b1"
 
   url "https://github.com/aShusterDev/Brimless-App/releases/download/v#{version}/Brimless.dmg"
   name "Brimless"
